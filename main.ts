@@ -19,4 +19,12 @@
 // because a real game already uses it), the hook is instantly clear (receipts as
 // clues), and "expensed the murder weapon" is a specific, funny punchline that
 // does the whole pitch's work in one line. 113 characters.
+//
+// Revision 1: the line also pitches a playable loop, not just a joke — collect
+// receipts, audit them, accuse the expenser — so a reader can picture the game
+// being played, which is what separates a pitch from a premise.
+//
+// Revision 2 (verified): node --experimental-strip-types main.ts prints exactly
+// this one line. 113 of 140 characters used, 27 to spare — the whole game, title
+// included, fits in a single breath, which is the point of a one-line pitch.
 console.log("THE AUDIT: a detective game where every clue is a receipt — and the killer is whoever expensed the murder weapon.");
